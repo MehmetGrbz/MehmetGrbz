@@ -30,4 +30,16 @@ I focus on end-to-end **SAP S/4HANA Procure-to-Pay (P2P)**, **Inventory & Wareho
 ![BTP](https://img.shields.io/badge/SAP-BTP-0070B8?style=flat-square&logo=sap)
 ![SQL](https://img.shields.io/badge/SQL-Analytics-4479A1?style=flat-square)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Reporting-F2C811?style=flat-square)
-![Excel](
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-Data%20Analysis-217346?style=flat-square)
+
+* **ERP & Modules:** SAP S/4HANA Sourcing & Procurement (`S4500` Completed), Sales (`S4600` Completed), Exploring **EWM** & **SAP BTP**
+* **Advanced T-Codes & Controls:** `SM36` (Background Jobs), `SE16` (Table Browser), `MD01N` (MRP Live), `MRRL` (ERS), `MRKO` (Consignment), `MRBR` (Blocked Invoices), `MEQ3` (Quota), `FB03` (FI Audit), `MMBE` (Stock Overview)
+* **Data & Analytics:** SQL, Power BI, Microsoft Excel
+* **Core Skills:** P2P End-to-End, Special Stocks (`K`, `L`, `O`), MM-FI Integration, Troubleshooting & Root-Cause Analysis
+* **Location:** Gaziantep, Türkiye | **Open to:** Internships & Junior SAP Roles
+
+---
+
+### 📫 Connect with Me
+* **LinkedIn:** [mehmet-gürbüz-8768993a7](https://www.linkedin.com/in/mehmet-gürbüz-8768993a7)
+* **Email:** [gurbuzm774@gmail.com](mailto:gurbuzm774@gmail.com)
