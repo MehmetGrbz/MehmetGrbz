@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Mehmet Gürbüz 👋
 
-<!--
-**MehmetGrbz/MehmetGrbz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**International Trade & Logistics Student | Aspiring SAP S/4HANA Functional Consultant (MM / SD / EWM / BTP)**
 
-Here are some ideas to get you started:
+I focus on end-to-end **SAP S/4HANA Procure-to-Pay (P2P)**, **Inventory & Warehouse Management**, **Order-to-Cash (O2C)**, and **SAP BTP** workflows — documenting every scenario with real system screenshots, T-Code maps, and balanced MM-FI reconciliations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🎯 SAP S/4HANA End-to-End Portfolio (9 Case Studies)
+
+| # | Case Study | Key Processes & T-Codes | Focus Area |
+| :-: | :--- | :--- | :--- |
+| **1** | **[Zero-Touch P2P & ERS](https://github.com/MehmetGrbz/SAP-S4HANA-Zero-Touch-P2P-ERS-Automation)** | `ME21N`, `MIGO (101)`, `MRRL`, `FB03` | Automated Invoice Settlement |
+| **2** | **[Advanced P2P Control Tower](https://github.com/MehmetGrbz/SAP-S4HANA-ADVANCED-P2P-CONTROL-TOWER-)** | `MD01N`, `PR/PO`, `MIGO`, `MIRO`, `OTIF` | MRP Live & KPI Governance |
+| **3** | **[Subcontracting (Fason / L)](https://github.com/MehmetGrbz/SAP-S4HANA-Subcontracting-Fason-Case-Study)** | `ME23N (L)`, `MIGO (541/101)`, `MIRO`, `FB03` | Special Stock `O` & BOM |
+| **4** | **[Vendor Consignment (K)](https://github.com/MehmetGrbz/SAP-S4HANA-Consignment-Case-Study)** | `ME13`, `ME23N (K)`, `MIGO (411 K)`, `MRKO` | Consignment Settlement |
+| **5** | **[Stock Transport Order (UB)](https://github.com/MehmetGrbz/SAP-S4HANA-STO-Plant-to-Plant-Case-Study)** | `MM03`, `MM02`, `ME23N (UB)`, `MIGO`, `MMBE` | Plant-to-Plant Transfer & Fix |
+| **6** | **[Return Delivery & Credit Memo](https://github.com/MehmetGrbz/SAP-S4HANA-Return-Delivery-Credit-Memo)** | `ME23N`, `MIGO (101/122)`, `MIRO` | Quality Return & Reversal |
+| **7** | **[Contracts & Quota Arrangement](https://github.com/MehmetGrbz/SAP-S4HANA-Contracts-Quota-Source-Determination)** | `ME33K (MK)`, `MEQ3`, `ME51N` | 70/30 Split & Source Determ. |
+| **8** | **[3-Way Match & Price Variance](https://github.com/MehmetGrbz/SAP-S4HANA-3Way-Match-Price-Variance-MRBR)** | `ME23N`, `MIGO`, `MIRO`, `M8075`, `MRBR` | Tolerance Block & Release |
+| **9** | **[GR/IR Clearing Reconciliation](https://github.com/MehmetGrbz/SAP-S4HANA-GR-IR-Clearing-Reconciliation)** | `ME23N`, `FB03`, `PO History` | Account `21120000` Audit |
+
+---
+
+### 🛠️ Tech & Functional Stack
+![SAP S/4HANA](https://img.shields.io/badge/SAP-S%2F4HANA-0070B8?style=flat-square&logo=sap)
+![MM](https://img.shields.io/badge/SAP-MM-0070B8?style=flat-square&logo=sap)
+![SD](https://img.shields.io/badge/SAP-SD-0070B8?style=flat-square&logo=sap)
+![EWM](https://img.shields.io/badge/SAP-EWM-0070B8?style=flat-square&logo=sap)
+![BTP](https://img.shields.io/badge/SAP-BTP-0070B8?style=flat-square&logo=sap)
+![SQL](https://img.shields.io/badge/SQL-Analytics-4479A1?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-Reporting-F2C811?style=flat-square)
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-Data%20Analysis-217346?style=flat-square)
+
+* **ERP & Modules:** SAP S/4HANA Sourcing & Procurement (`S4500` Completed), Sales (`S4600` Completed), Exploring **EWM** & **SAP BTP**
+* **Data & Analytics:** SQL, Power BI, Microsoft Excel
+* **Core Skills:** P2P End-to-End, Special Stocks (`K`, `L`, `O`), MM-FI Integration, Troubleshooting (`SM36`, `SE16`, `MRBR`)
+  * **Location:** Gaziantep, Türkiye | **Open to:** Internships & Junior SAP Roles
+
+---
+
+### 📫 Connect with Me
+* **LinkedIn:** [mehmet-gürbüz-8768993a7](https://www.linkedin.com/in/mehmet-gürbüz-8768993a7)
+* **Email:** [gurbuzm774@gmail.com](mailto:gurbuzm774@gmail.com)
