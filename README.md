@@ -2,23 +2,23 @@
 
 **International Trade & Logistics Student | Aspiring SAP S/4HANA Functional Consultant (MM / SD / EWM / BTP)**
 
-I focus on end-to-end **SAP S/4HANA Procure-to-Pay (P2P)**, **Inventory & Warehouse Management**, **Order-to-Cash (O2C)**, and **SAP BTP** workflows — documenting every scenario with real system screenshots, T-Code maps, and balanced MM-FI reconciliations.
+I focus on end-to-end **SAP S/4HANA Procure-to-Pay (P2P)**, **Inventory & Warehouse Management**, **Order-to-Cash (O2C)**, and **SAP BTP** workflows — documenting every scenario with real system screenshots, advanced T-Code maps, and balanced MM-FI reconciliations.
 
 ---
 
 ### 🎯 SAP S/4HANA End-to-End Portfolio (9 Case Studies)
 
-| # | Case Study | Key Processes & T-Codes | Focus Area |
+| # | Case Study | Key Processes & Advanced T-Codes | Focus Area |
 | :-: | :--- | :--- | :--- |
-| **1** | **[Zero-Touch P2P & ERS](https://github.com/MehmetGrbz/SAP-S4HANA-Zero-Touch-P2P-ERS-Automation)** | `ME21N`, `MIGO (101)`, `MRRL`, `FB03` | Automated Invoice Settlement |
-| **2** | **[Advanced P2P Control Tower](https://github.com/MehmetGrbz/SAP-S4HANA-ADVANCED-P2P-CONTROL-TOWER-)** | `MD01N`, `PR/PO`, `MIGO`, `MIRO`, `OTIF` | MRP Live & KPI Governance |
+| **1** | **[Zero-Touch P2P & ERS](https://github.com/MehmetGrbz/SAP-S4HANA-Zero-Touch-P2P-ERS-Automation)** | `ME21N`, `MIGO (101)`, `MRRL`, `SM36`, `FB03` | Automated Invoice Settlement |
+| **2** | **[Advanced P2P Control Tower](https://github.com/MehmetGrbz/SAP-S4HANA-ADVANCED-P2P-CONTROL-TOWER-)** | `MD01N`, `ME51N`, `ME21N`, `MIGO`, `MIRO`, `SE16` | MRP Live & KPI Governance |
 | **3** | **[Subcontracting (Fason / L)](https://github.com/MehmetGrbz/SAP-S4HANA-Subcontracting-Fason-Case-Study)** | `ME23N (L)`, `MIGO (541/101)`, `MIRO`, `FB03` | Special Stock `O` & BOM |
 | **4** | **[Vendor Consignment (K)](https://github.com/MehmetGrbz/SAP-S4HANA-Consignment-Case-Study)** | `ME13`, `ME23N (K)`, `MIGO (411 K)`, `MRKO` | Consignment Settlement |
 | **5** | **[Stock Transport Order (UB)](https://github.com/MehmetGrbz/SAP-S4HANA-STO-Plant-to-Plant-Case-Study)** | `MM03`, `MM02`, `ME23N (UB)`, `MIGO`, `MMBE` | Plant-to-Plant Transfer & Fix |
 | **6** | **[Return Delivery & Credit Memo](https://github.com/MehmetGrbz/SAP-S4HANA-Return-Delivery-Credit-Memo)** | `ME23N`, `MIGO (101/122)`, `MIRO` | Quality Return & Reversal |
 | **7** | **[Contracts & Quota Arrangement](https://github.com/MehmetGrbz/SAP-S4HANA-Contracts-Quota-Source-Determination)** | `ME33K (MK)`, `MEQ3`, `ME51N` | 70/30 Split & Source Determ. |
 | **8** | **[3-Way Match & Price Variance](https://github.com/MehmetGrbz/SAP-S4HANA-3Way-Match-Price-Variance-MRBR)** | `ME23N`, `MIGO`, `MIRO`, `M8075`, `MRBR` | Tolerance Block & Release |
-| **9** | **[GR/IR Clearing Reconciliation](https://github.com/MehmetGrbz/SAP-S4HANA-GR-IR-Clearing-Reconciliation)** | `ME23N`, `FB03`, `PO History` | Account `21120000` Audit |
+| **9** | **[GR/IR Clearing Reconciliation](https://github.com/MehmetGrbz/SAP-S4HANA-GR-IR-Clearing-Reconciliation)** | `ME23N`, `FB03`, `SE16`, `PO History` | Account `21120000` Audit |
 
 ---
 
@@ -33,9 +33,10 @@ I focus on end-to-end **SAP S/4HANA Procure-to-Pay (P2P)**, **Inventory & Wareho
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-Data%20Analysis-217346?style=flat-square)
 
 * **ERP & Modules:** SAP S/4HANA Sourcing & Procurement (`S4500` Completed), Sales (`S4600` Completed), Exploring **EWM** & **SAP BTP**
+* **Advanced T-Codes & Controls:** `SM36` (Background Jobs), `SE16` (Table Browser), `MD01N` (MRP Live), `MRRL` (ERS), `MRKO` (Consignment), `MRBR` (Blocked Invoices), `MEQ3` (Quota), `FB03` (FI Audit), `MMBE` (Stock Overview)
 * **Data & Analytics:** SQL, Power BI, Microsoft Excel
-* **Core Skills:** P2P End-to-End, Special Stocks (`K`, `L`, `O`), MM-FI Integration, Troubleshooting (`SM36`, `SE16`, `MRBR`)
-  * **Location:** Gaziantep, Türkiye | **Open to:** Internships & Junior SAP Roles
+* **Core Skills:** P2P End-to-End, Special Stocks (`K`, `L`, `O`), MM-FI Integration, Troubleshooting & Root-Cause Analysis
+* **Location:** Gaziantep, Türkiye | **Open to:** Internships & Junior SAP Roles
 
 ---
 
